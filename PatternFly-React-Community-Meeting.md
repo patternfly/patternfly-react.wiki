@@ -1,12 +1,12 @@
 ### Our next community meeting is scheduled 
 
-**Date and time:**
+**Date and time:**  
 Tuesday August 22, at 11:00am EDT
 
-**Video conference link:**
+**Video conference link:**  
 https://bluejeans.com/424387898	
 
-**Dial-in info:**
+**Dial-in info:**  
 Dial: 1-888-847-2201, ID: 424387898 or See all numbers
 
 **Agenda**  
