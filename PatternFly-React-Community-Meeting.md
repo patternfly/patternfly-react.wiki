@@ -1,4 +1,7 @@
-### Our next community meeting is scheduled for **Tuesday August 22, at 11:00am EDT**.
+### Our next community meeting is scheduled 
+
+**Date and time:**
+Tuesday August 22, at 11:00am EDT
 
 **Video conference link:**
 https://bluejeans.com/424387898	
