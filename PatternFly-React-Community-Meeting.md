@@ -10,6 +10,7 @@ https://bluejeans.com/424387898
 Dial: 1-888-847-2201, ID: 424387898 or See all numbers
 
 **Agenda**  
-* PatternFly CSS next, _Andres Galante_
-* Typescript, ES6, Flow, _Patrick Riley_
-* Demo: TripleO components, _Jiri Tomacek_
+* **PatternFly CSS Next**, _Andres Galante_  
+    During this meeting we will talk about the problems we are facing with PatternFly 3 CSS and share our plan for a new CSS architecture for the next PatternFly to gather feedback.
+* **Typescript**, ES6, Flow, _Patrick Riley_
+* **Demo: TripleO components**, _Jiri Tomacek_
