@@ -1,6 +1,16 @@
-### Past Community Meetings
-Get slides and recordings from past community meetings on the [PatternFly Community Meeting](http://www.patternfly.org/community/monthly-community-meeting/) page. 
+### Our next community meeting is scheduled 
 
+**Date and time:**  
+Tuesday August 22, at 11:00am EDT
 
-### Next Community Meeting
-Our next meeting will be scheduled sometime in October 2017. Check back later for more details on agenda and date/time.
+**Video conference link:**  
+https://bluejeans.com/424387898	
+
+**Dial-in info:**  
+Dial: 1-888-847-2201, ID: 424387898 or See all numbers
+
+**Agenda**  
+* **PatternFly CSS Next**, _Andres Galante_  
+    During this meeting we will talk about the problems we are facing with PatternFly 3 CSS and share our plan for a new CSS architecture for the next PatternFly to gather feedback.
+* **Typescript**, ES6, Flow, _Patrick Riley_
+* **Demo: TripleO components**, _Jiri Tomacek_
