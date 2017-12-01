@@ -13,4 +13,10 @@ https://bluejeans.com/861117604
 Dial: 1-888-847-2201, ID: 861117604 or [See all numbers](http://bluejeans.com/premium-numbers)
 
 **Agenda**  
-*To be determined*
+* Announcements
+* Contributions
+* Discussion
+    * Project Board
+    * Less vs Sass
+    * Extending React-Bootstrap
+    * React 16
