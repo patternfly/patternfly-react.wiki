@@ -20,3 +20,4 @@ Dial: 1-888-847-2201, ID: 861117604 or [See all numbers](http://bluejeans.com/pr
     * Less vs Sass
     * Extending React-Bootstrap
     * React 16
+* Internationalization Approaches, Jiri Tomasek
