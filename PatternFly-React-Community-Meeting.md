@@ -7,19 +7,18 @@ Get slides and recordings from past community meetings on the [PatternFly Commun
 
 ### Next Community Meeting
 **Date and time:**
-Wednesday, January 10 2018 at 9:30am EDT		
+Wednesday, February 14 2018 at 10:00am EDT		
 		
 **Video conference link:**  		
-https://bluejeans.com/892118876	
+https://bluejeans.com/259952429 
 		
 **Dial-in info:**  		
-Dial: 1-888-847-2201, ID: 892118876 or [See all numbers](http://bluejeans.com/premium-numbers)		
+Dial: 1-888-847-2201, ID: 259952429 or [See all numbers](http://bluejeans.com/premium-numbers)		
 		
 **Agenda** 
 * Announcements
 * Contributions
-* Discussion
-    * Component Priorities
-    * Project Board
+* Discussion/Demos
+  * _To be finalized_
 * Open Forum
 * React Meetups/Conferences
