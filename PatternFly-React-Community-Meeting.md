@@ -19,6 +19,11 @@ Dial: 1-888-847-2201, ID: 259952429 or [See all numbers](http://bluejeans.com/pr
 * Announcements
 * Contributions
 * Discussion/Demos
-  * _To be finalized_
+  * Quick Poll
+  * Contributing Guide Updates
+  * Demo - Vertical Nav
+  * Demo - Redux
+  * Demo - Entitlements
+  * Poll Results
 * Open Forum
 * React Meetups/Conferences
