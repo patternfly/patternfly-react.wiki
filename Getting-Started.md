@@ -25,7 +25,7 @@ PatternFly React currently uses the [Standard Javascript Style](https://standard
 
 A good percentage of the javascript rules mentioned will be automatically fixed by our current code formatter,  [Prettier](https://prettier.io/), so it is important  to use Prettier when contributing to PatternFly React. 
 
-## Prettier
+### Prettier
 You can run the Prettier auto formatter in a few ways:
 
 * Use your IDE and auto-format the code on save. This will likely be the most reliable option if you want immediate feedback on what the code will look like after it has been formatted as you develop. Prettier supports all of the most popular IDEs in use today. Find your IDE and install the plugin from the list of editors Prettier supports [here](https://prettier.io/docs/en/editors.html). 
