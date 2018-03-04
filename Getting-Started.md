@@ -36,11 +36,12 @@ You can run the Prettier auto formatter in a few ways:
 The following is a breakdown of many of the Javascript rules a  implemented (beyond formatting rules fixed by Prettier) and how you can go about fixing them. You can find the most up to date settings on these rules in PatternFly React's [eslintrc](https://github.com/patternfly/patternfly-react/blob/master/.eslintrc).
 
 ### Eslint Rules
-The following are a few of the most common lint rule issues you may encounter. These notes are meant to help beginners. As always, consult the latest documentation when addressing these rules.
+The following are a few of the most common lint rule issues you may encounter in PatternFly React. These notes are meant to help beginners. As always, consult the latest documentation when addressing these rules.
 
 #### React Rules
 
 **react/prefer-stateless-function**
+
 First and foremost, please try to ensure all React components are stateless when possible (i.e. a component should be stateless if it does not use `this.state` or the `this` keyword). Stateless components optimize the rendering path, ensure modular design, promote good test coverage, and ensure good separation of concerns ([read more](https://hackernoon.com/react-stateless-functional-components-nine-wins-you-might-have-overlooked-997b0d933dbc) on why stateless components are preferred).  When possible, you should always "[lift state](https://reactjs.org/docs/lifting-state-up.html)" to the closest common ancestor. This is a core tenant of React and ensures a reduced surface area for bugs .
 
 Example bad:
@@ -129,6 +130,7 @@ let updatedRow;
 See the following [eslint rule](https://eslint.org/docs/rules/one-var) for more details.
 
 **import/first**
+
 Absolute imports should become relative imports.
 
 Example bad:
@@ -149,6 +151,7 @@ import { bindMethods } from  '../../../common/helpers';
 See the following [eslint rule](https://github.com/benmosher/eslint-plugin-import/blob/master/docs/rules/first.md) for more details.
 
 **prefer-destructuring**
+
 Example bad:
 ```
 const checked = event.target.checked;
@@ -160,6 +163,7 @@ const { checked } =  event.target;
 See the following [eslint rule](https://eslint.org/docs/rules/prefer-destructuring) for more details.
 
 **class-methods-use-this**
+
 This rule fails when you have a class method that does not use `this` and should be marked static. All class methods should be bound to the class and use `this`.
 
 Example bad:
@@ -187,6 +191,7 @@ class MockServerApi extends React.Component {
 See the following [eslint rule](https://eslint.org/docs/rules/class-methods-use-this) for more details.
 
 **consistent-return**
+
 All functions should consistently return a value (both JSX and non JSX functions). 
 
 Example bad: 
@@ -217,6 +222,7 @@ Note: You may also frequently see this rule fail when iterating with `map`. Ensu
 See the following [eslint rule](https://eslint.org/docs/rules/consistent-return) for more details.
 
 **no-restricted-globals**
+
 Example bad:
 ```
 !isNaN(value)
