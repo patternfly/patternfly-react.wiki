@@ -151,7 +151,8 @@ import { bindMethods } from  '../../../common/helpers';
 See the following [eslint rule](https://github.com/benmosher/eslint-plugin-import/blob/master/docs/rules/first.md) for more details.
 
 **prefer-destructuring**
-
+ES6 gives us the ability to [destructure assignments](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment). Please prefer destructuring when possible.
+ 
 Example bad:
 ```
 const checked = event.target.checked;
