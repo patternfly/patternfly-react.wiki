@@ -21,9 +21,9 @@ PatternFly React currently uses [Jest](https://facebook.github.io/jest/) for run
 ## Code Conventions
 This section is meant to further detail some of the conventions mentioned in the Code Consistency section of the [Contributing Guide](https://github.com/patternfly/patternfly-react/blob/master/CONTRIBUTING.md#code-consistency).
 
-PatternFly React currently uses the [Standard Javascript Style](https://standardjs.com/) and [Airbnb Style Guide](https://github.com/airbnb/javascript) rule conventions for Javascript. We've tailored many of these rules to help keep the code consistent and help ensure our continuous integration system can test rules when a pull request is opened. We've also ensured these rules work in conjunction with our auto formatter mentioned above.
+PatternFly React currently uses the [Standard Javascript Style](https://standardjs.com/) and [Airbnb Style Guide](https://github.com/airbnb/javascript) rule conventions for Javascript. We've tailored many of these rules to help keep the code consistent and help ensure our continuous integration system can test rules when a pull request is opened. We've also ensured these rules work in conjunction with our auto formatter, [Prettier](https://prettier.io/).
 
-A good percentage of the javascript rules mentioned will be automatically fixed by our current code formatter,  [Prettier](https://prettier.io/), so it is important  to use Prettier when contributing to PatternFly React. 
+A good percentage of the javascript rules mentioned will be automatically fixed by Prettier, so it is important  to use Prettier when contributing to PatternFly React. 
 
 ### Prettier
 You can run the Prettier auto formatter in a few ways:
@@ -33,7 +33,7 @@ You can run the Prettier auto formatter in a few ways:
 * Run the command:
    * You can simply run `npm run prettier` and all code will be formatted. 
    
-The following is a breakdown of many of the Javascript rules a  implemented (beyond formatting rules fixed by Prettier) and how you can go about fixing them. You can find the most up to date settings on these rules in PatternFly React's [eslintrc](https://github.com/patternfly/patternfly-react/blob/master/.eslintrc).
+The following is a breakdown of many of the Javascript rules implemented (beyond formatting rules fixed by Prettier) and how you can go about fixing them. You can find the most up to date settings on these rules in PatternFly React's [eslintrc](https://github.com/patternfly/patternfly-react/blob/master/.eslintrc).
 
 ### Eslint Rules
 The following are a few of the most common lint rule issues you may encounter in PatternFly React. These notes are meant to help beginners. As always, consult the latest documentation when addressing these rules.
@@ -42,7 +42,7 @@ The following are a few of the most common lint rule issues you may encounter in
 
 **react/prefer-stateless-function**
 
-First and foremost, please try to ensure all React components are stateless when possible (i.e. a component should be stateless if it does not use `this.state` or the `this` keyword). Stateless components optimize the rendering path, ensure modular design, promote good test coverage, and ensure good separation of concerns ([read more](https://hackernoon.com/react-stateless-functional-components-nine-wins-you-might-have-overlooked-997b0d933dbc) on why stateless components are preferred).  When possible, you should always "[lift state](https://reactjs.org/docs/lifting-state-up.html)" to the closest common ancestor. This is a core tenant of React and ensures a reduced surface area for bugs .
+First and foremost, please try to ensure all React components are stateless when possible (i.e. a component should be stateless if it does not use `this.state` or the `this` keyword). Stateless components optimize the rendering path, ensure modular design, promote good test coverage, and ensure good separation of concerns ([read more](https://hackernoon.com/react-stateless-functional-components-nine-wins-you-might-have-overlooked-997b0d933dbc) on why stateless components are preferred).  When possible, you should always "[lift state](https://reactjs.org/docs/lifting-state-up.html)" to the closest common ancestor. This is a core tenant of React and ensures a reduced surface area for bugs.
 
 Example bad:
 ```
@@ -64,7 +64,7 @@ See the following [eslint rule](https://github.com/yannickcr/eslint-plugin-react
 
 **react/require-default-props**
 
-This lint rule indicates you have left our a default prop. All `propTypes` which are not marked `isRequired` should have a corresponding `defaultProp`. 
+This lint rule indicates you have left out a default prop. All `propTypes` which are not marked `isRequired` should have a corresponding `defaultProp`. 
 
 Example bad (missing defaults):
 ```
@@ -131,7 +131,7 @@ See the following [eslint rule](https://eslint.org/docs/rules/one-var) for more 
 
 **import/first**
 
-Absolute imports should become relative imports.
+Absolute imports should come before relative imports.
 
 Example bad:
 ```
