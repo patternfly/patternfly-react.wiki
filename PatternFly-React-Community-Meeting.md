@@ -19,5 +19,9 @@ Dial: 1-888-847-2201, ID: 259952429 or [See all numbers](http://bluejeans.com/pr
 * Announcements
 * Contributions
 * Discussion/Demos
+    * Testing w/ Enzyme, Allen Wight from MiQ
+    * Monorepos, Karel Hala from MiQ
+    * Manager/Structuring Patterns, Avi Sharvit from Foreman
+    * Demo - Repositories, Walden Raines from Foreman/Katello
 * Open Forum
 * React Meetups/Conferences
