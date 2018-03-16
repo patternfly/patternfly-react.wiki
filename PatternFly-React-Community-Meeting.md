@@ -7,7 +7,7 @@ Get slides and recordings from past community meetings on the [PatternFly Commun
 
 ### Next Community Meeting
 **Date and time:**
-Wednesday, March 14 2018 at 10:00am EDT		
+Wednesday, April 11 2018 at 10:00am EDT		
 		
 **Video conference link:**  		
 https://bluejeans.com/259952429 
@@ -19,8 +19,5 @@ Dial: 1-888-847-2201, ID: 259952429 or [See all numbers](http://bluejeans.com/pr
 * Announcements
 * Contributions
 * Discussion/Demos
-    * Testing w/ Enzyme, Allen Wight from MiQ
-    * Monorepos, Karel Hala from MiQ
-    * Demo - Repositories, Walden Raines from Foreman/Katello
 * Open Forum
 * React Meetups/Conferences
