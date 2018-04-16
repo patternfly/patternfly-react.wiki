@@ -13,7 +13,7 @@ The following React lifecycle patterns are changing going forward and should be 
 
 The `StatefulWizardPattern` is the first PatternFly React component to consume `getDerivedStateFromProps`. There are also breaking changes introduced for those that were consuming `Wizard` before. We've elected to make all instances of the `Wizard` component use `Modal` internally after the design decision to no longer support embedded wizard patterns in PatternFly. More about this can be read on the design issue [here](https://github.com/patternfly/patternfly-design/issues/532).
 
-If your already consuming the existing `Wizard`, you'd need to minimally apply the following changes downstream:
+If you're already consuming the existing `Wizard`, you'd need to minimally apply the following changes downstream:
 
 Before:
 ```
