@@ -19,6 +19,7 @@ If you're already consuming the existing `Wizard`, you'd need to minimally apply
 * The Wizard component is now a Modal component and should no longer be a child to the Modal component.
 * Set the `show`, and `onHide` properties for the modal on the Wizard component itself.
 * Use Wizard.Header, Wizard.Body, and Wizard.Footer components rather than the Modal counterparts.
+* Pass the callback function for the close button in the header to the Modal.Header as `onClose`
  
 Before:
 ```
@@ -32,7 +33,11 @@ Before:
    </Modal.Header>
    <Modal.Body className="wizard-pf-body clearfix">
      <Wizard.Row>
-       <Wizard.Main>{mockLoadingContents()}</Wizard.Main>
+       <Wizard.Main>
+
+         ...your wizard contents here
+
+       </Wizard.Main>
      </Wizard.Row>
    </Modal.Body>
    <Modal.Footer className="wizard-pf-footer">
@@ -57,7 +62,11 @@ After:
   <Wizard.Header onClose={this.close} title="Wizard Title" />
   <Wizard.Body>
     <Wizard.Row>
-      <Wizard.Main>{mockLoadingContents()}</Wizard.Main>
+      <Wizard.Main>
+
+         ...your wizard contents here
+
+      </Wizard.Main>
     </Wizard.Row>
   </Wizard.Body>
   <Wizard.Footer>
