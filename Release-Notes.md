@@ -13,8 +13,13 @@ The following React lifecycle patterns are changing going forward and should be 
 
 The `StatefulWizardPattern` is the first PatternFly React component to consume `getDerivedStateFromProps`. There are also breaking changes introduced for those that were consuming `Wizard` before. We've elected to make all instances of the `Wizard` component use `Modal` internally after the design decision to no longer support embedded wizard patterns in PatternFly. More about this can be read on the design issue [here](https://github.com/patternfly/patternfly-design/issues/532).
 
+### Wizard Changes
 If you're already consuming the existing `Wizard`, you'd need to minimally apply the following changes downstream:
 
+* The Wizard component is now a Modal component and should no longer be a child to the Modal component.
+* Set the `show`, and `onHide` properties for the modal on the Wizard component itself.
+* Use Wizard.Header, Wizard.Body, and Wizard.Footer components rather than the Modal counterparts.
+ 
 Before:
 ```
 <Modal show={showModal} onHide={this.close} dialogClassName="modal-lg wizard-pf">
