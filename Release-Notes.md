@@ -1,6 +1,6 @@
 # Release Notes 
 
-## PatternFly React 2.0 (DRAFT)
+## PatternFly React 2.0
 **Please note**: the PatternFly React 2.0 release contains breaking changes to the `Wizard` and moves PatternFly React onto React 16.3. Going forward, all consumers of PatternFly React will receive a warning if they are not using React `^16.3.1` or  compatible versions. 
 
 Existing components will continue to function in previous versions of React, however all components which begin to make use of React 16.3 APIs will require React 16.3+ downstream. This includes API changes for the new [Context API](https://reactjs.org/blog/2018/03/29/react-v-16-3.html#official-context-api), [createRef API](https://reactjs.org/blog/2018/03/29/react-v-16-3.html#createref-api),  component [Lifecycle API](https://reactjs.org/blog/2018/03/29/react-v-16-3.html#component-lifecycle-changes), and [Strict Mode](https://reactjs.org/blog/2018/03/29/react-v-16-3.html#strictmode-component) (yet to be adopted).
