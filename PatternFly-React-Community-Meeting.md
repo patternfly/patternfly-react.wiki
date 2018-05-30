@@ -7,7 +7,7 @@ Get slides and recordings from past community meetings on the [PatternFly Commun
 
 ### Next Community Meeting
 **Date and time:**
-Wednesday, June 13 2018 at 10:00am EDT		
+Wednesday, July 11 2018 at 10:00am EDT		
 		
 **Video conference link:**  		
 https://bluejeans.com/259952429 
