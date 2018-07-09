@@ -19,5 +19,7 @@ Dial: 1-888-847-2201, ID: 259952429 or [See all numbers](http://bluejeans.com/pr
 * Announcements
 * Contributions
 * Discussion/Demos
+  * PatternFly 3 React Demo App, Patrick Riley
+  * PatternFly 4, Doug Miller
 * Open Forum
 * React Meetups/Conferences
