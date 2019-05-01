@@ -1,0 +1,1 @@
+To see available types, go to node_modules/typescript/lib/lib.d.ts in the root PatternFly-React folder after running yarn install.
