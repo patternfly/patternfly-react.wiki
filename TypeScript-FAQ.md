@@ -24,3 +24,17 @@ export interface LabelProps extends React.HTMLProps<HTMLSpanElement> {
 The type you use in `React.HTMLProps<YOUR TYPE HERE>` should reflect the type of the component you return. In cases where the component can return multiple components with different types, you should use a more generic type like `HTMLElement`.
 
 To see available types, go to `node_modules/typescript/lib/lib.dom.d.ts` in the root PatternFly-React folder after running yarn install.
+
+In some cases, you will need to avoid duplicating a type specified in `React.HTMLProps<YOUR TYPE HERE>`. You can use `Omit` for this purpose. In the example below, size and className are omitted from the inherited type `HTMLHeadingElement` and then specified within the interface `TitleProps`.
+```
+export interface TitleProps extends Omit<React.HTMLProps<HTMLHeadingElement>, 'size' | 'className'> {
+  /** the size of the Title  */
+  size: keyof typeof BaseSizes;
+  /** content rendered inside the Title */
+  children?: React.ReactNode;
+  /** Additional classes added to the Title */
+  className?: string;
+  /** the heading level to use */
+  headingLevel?: TitleLevel;
+}
+```
