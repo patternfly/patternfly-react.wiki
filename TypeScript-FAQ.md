@@ -7,7 +7,7 @@ Need to learn TypeScript? [Dive into the documentation](http://www.typescriptlan
 
 # Useful Links
 * [TypeScript Essential Training on LinkedIn Learning](https://www.linkedin.com/learning/typescript-essential-training)
-* [Starter Template for TypeScript and React](https://github.com/Microsoft/TypeScript-React-Starter#typescript-react-starter) (the README is a detailed overview of how to use TypeScript with React) 
+* [Starter Template for TypeScript and React](https://github.com/Microsoft/TypeScript-React-Starter#typescript-react-starter)
 * [React TypeScript Cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet)
 * [React Type Definitions](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/types/react/index.d.ts)
 
