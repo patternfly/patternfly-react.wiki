@@ -50,7 +50,10 @@ export class Wizard extends React.Component<WizardProps, WizardState> {
 These components are pretty easy to convert.
 ### Default Props
 ```ts
-export const WizardBody: React.SFC<WizardBodyProps> = ({ children, hasBodyPadding = true }) => (
+export const WizardBody: React.SFC<WizardBodyProps> = ({
+  children,
+  hasBodyPadding = true
+}) => (
   <main>
     {children}
   </main>
