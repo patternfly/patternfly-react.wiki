@@ -59,3 +59,6 @@ export const WizardBody: React.SFC<WizardBodyProps> = ({ children, hasBodyPaddin
 
 ## Typechecking + Linting
 Both of these are required for the build to pass. Run `yarn typecheck` in react-core to typecheck your component. Run `yarn lint:ts` to lint your TS files. These results aren't always the same as what VSCode natively says, we need to find a way to share our tsconfig.typecheck.json and tslint.json with VSCode :)
+
+## Integration Test
+We can't test that our types work as expected for consumers without integration tests. When you convert a component, add a demo to `react-integration` and that's all (for now...)
