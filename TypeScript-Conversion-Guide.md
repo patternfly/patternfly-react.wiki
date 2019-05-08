@@ -33,7 +33,7 @@ export interface TitleProps extends Omit<React.HTMLProps<HTMLHeadingElement>, 's
 }
 ```
 
-HTMLImageElement' types are shot for some reason, so for now use `extends React.DetailedHTMLProps<React.ImgHTMLAttributes<HTMLImageElement>, HTMLImageElement>`.
+`HTMLImageElement`'s types are shot for some reason, so for now use `extends React.DetailedHTMLProps<React.ImgHTMLAttributes<HTMLImageElement>, HTMLImageElement>`.
 
 ### Default Props
 Use the `static` attribute as follows:
