@@ -22,5 +22,5 @@ React-docgen cannot parse types outside of your component file. Move all types t
 ```js
 const docgen = require('react-docgen');
 const props = docgen.parse(`YOUR_COPY_PASTED_COMPONENT_FILE`, null, null, { filename: 'a.tsx' });
-console.log(JSON.stringify(props, null, 2))
+console.log(JSON.stringify(props, null, 2));
 ```
