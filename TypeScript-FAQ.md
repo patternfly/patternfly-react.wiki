@@ -18,7 +18,7 @@ There are common issues with the docs.
 Include `typescript: true` in the frontmatter of the markdown.
 
 ## Why aren't the props for my new component showing in the docs?
-React-docgen cannot parse types outside of your component file. Move all types to that file. To debug prop errors, you can test using this simple script:
+React-docgen cannot parse types outside of your component file. Move all types to that file. To debug prop errors, you can use this simple script:
 ```js
 const docgen = require('react-docgen');
 const props = docgen.parse(`YOUR_COPY_PASTED_COMPONENT_FILE`, null, null, { filename: 'a.tsx' });
