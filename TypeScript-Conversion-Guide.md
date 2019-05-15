@@ -60,6 +60,24 @@ export const WizardBody: React.SFC<WizardBodyProps> = ({
 );
 ```
 
+## Const as PropTypes
+When a property can have only one of a specified set of string values, we will define a const with each of the possible values as the keys and values. export const and type out the strings in the prop type definition
+```ts
+export const OptionsMenuDirection = {
+  up: 'up',
+  down: 'down'
+};
+
+export interface OptionsMenuProps extends React.HTMLProps<HTMLDivElement>{
+  //prop type declarations
+  direction?: 'up' | 'down';
+}
+```
+
+
+## Use ReactNode
+We will try to use ReactNode as a type rather than ReactElement or ReactType (which is deprecated anyway) for relevant props unless there is a specific reason why you cannot.
+
 ## Typechecking + Linting
 Both of these are required for the build to pass. Run `yarn typecheck` in react-core to typecheck your component. Run `yarn lint:ts` to lint your TS files. These results aren't always the same as what VSCode natively says, we need to find a way to share our tsconfig.typecheck.json and tslint.json with VSCode :)
 
