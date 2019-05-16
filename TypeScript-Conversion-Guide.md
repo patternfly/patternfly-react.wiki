@@ -53,7 +53,7 @@ These components are pretty easy to convert.
 export const WizardBody: React.SFC<WizardBodyProps> = ({
   children,
   hasBodyPadding = true
-}) => (
+}: WizardBodyProps) => {
   <main>
     {children}
   </main>
@@ -63,7 +63,7 @@ export const WizardBody: React.SFC<WizardBodyProps> = ({
 ## Enum as PropTypes
 When a property can have only one of a specified set of string values, we will define a enum with each of the possible values as the keys and values. export enum and type out the strings in the prop type definition
 ```ts
-export enum OptionsMenuDirection: {
+export enum OptionsMenuDirection {
   up = 'up',
   down = 'down'
 };
