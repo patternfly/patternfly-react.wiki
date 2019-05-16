@@ -60,8 +60,8 @@ export const WizardBody: React.SFC<WizardBodyProps> = ({
 );
 ```
 
-## Const as PropTypes
-When a property can have only one of a specified set of string values, we will define a const with each of the possible values as the keys and values. export const and type out the strings in the prop type definition
+## Enum as PropTypes
+When a property can have only one of a specified set of string values, we will define a enum with each of the possible values as the keys and values. export enum and type out the strings in the prop type definition
 ```ts
 export enum OptionsMenuDirection: {
   up = 'up',
