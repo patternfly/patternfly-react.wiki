@@ -25,4 +25,4 @@ PatternFly 4
 
 # Release Schedule
 
-The `latest` tag points to our tested and verified latest release. The most recent version is a rolling release that builds off our master branch. We promote our rolling release to `latest` on important feature updates. Docs for these `latest` versions are available at [patternfly.org/v4/documentation/react](https://www.patternfly.org/v4/documentation/react/components/aboutmodal). Documentation for the latest prerelease is available at [patternfly-react.surge.sh](patternfly-react.surge.sh).
+The `latest` tag points to our tested and verified latest release. The most recent version is a rolling release that builds off our master branch. We promote our rolling release to `latest` on important feature updates. Docs for these `latest` versions are available at [patternfly.org/v4/documentation/react](https://www.patternfly.org/v4/documentation/react/components/aboutmodal). Documentation for `prereleases` is available at [patternfly-react.surge.sh](patternfly-react.surge.sh).
