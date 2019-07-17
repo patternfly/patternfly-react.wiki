@@ -1,6 +1,6 @@
 This is a quick guide to opting-out of the automatic stylesheet injection that happens as a side effect of importing `@patternfly/react-core` components in your UI.
 
-## The Problem: Too many styles to wade through in dev mode "`yarn start`"
+## The Problem: Too many styles to wade through in dev mode
 <img height="300" alt="Screen Shot 2019-06-14 at 10 32 06 AM" src="https://user-images.githubusercontent.com/5942899/59516623-bc2c5400-8e8f-11e9-9f13-e664523c52fe.png">
 
 ## The Solution: **Disable Patternfly React Auto Style Injection**
