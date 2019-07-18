@@ -16,11 +16,7 @@ You can run PatternFly 3 docs locally using:
 yarn start:pf3
 ```
 
-When you create a PR our CircleCI job will automatically make a storybook for you and upload a preview link. You can do it yourself by running:
-
-```
-yarn build:pf3
-```
+When you create a PR our CircleCI job will automatically make a storybook for you and upload a preview link.
 
 ### PatternFly 4
 PatternFly 4 uses Gatsby to demonstrate React UI components and patterns. You can read more about how to write your own docs and how its configuration works in its [README](https://github.com/patternfly/patternfly-react/tree/master/packages/patternfly-4/react-docs#react-docs).
@@ -31,10 +27,6 @@ yarn start:pf4
 ```
 
 When you create a PR our CircleCI job will automatically build our docs for you and upload a preview link. 
-
-```
-yarn build:pf4
-```
 
 ## Testing
 Both PatternFly 3 and PatternFly 4 use [Jest](https://facebook.github.io/jest/) for running tests. We use Airbnb's [Enzyme](http://airbnb.io/enzyme/) to render components using our own [snapshot-serializer](https://github.com/patternfly/patternfly-react/blob/master/packages/patternfly-4/react-core/scripts/snapshot-serializer.js). 
