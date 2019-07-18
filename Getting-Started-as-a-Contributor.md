@@ -22,6 +22,14 @@ When you create a PR our CircleCI job will automatically make a storybook for yo
 ### PatternFly 4
 PatternFly 4 uses Gatsby to demonstrate React UI components and patterns. You can read more about how to write your own docs and how its configuration works in its [README](https://github.com/patternfly/patternfly-react/tree/master/packages/patternfly-4/react-docs#react-docs).
 
+Some things to keep in mind when writing examples:
+
+1. You are unable to use experimental language features like [class properties](https://babeljs.io/docs/en/babel-plugin-proposal-class-properties) as [Buble](https://github.com/bublejs/buble) does not support them.
+1. The easiest way to develop your example is by creating an empty code block and then editing it in your browser. Once done, copy the code back to your Markdown file.
+1. Keep them simple. It is much easier for a person to understand what is going on.
+1. Try not to add extra external dependencies. These will only be approved on a case by case basis.
+
+
 You can run PatternFly 4 docs locally using:
 ```
 yarn start:pf4
