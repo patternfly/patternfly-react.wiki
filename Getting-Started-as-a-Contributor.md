@@ -1,5 +1,3 @@
-# PatternFly React Getting Started
-
 ## Requirements
 [Node >= 8](https://nodejs.org/en/download/) and [yarn > =1.6.0](https://yarnpkg.com/en/docs/install) are required for both PatternFly 3 and PatternFly 4.
 
