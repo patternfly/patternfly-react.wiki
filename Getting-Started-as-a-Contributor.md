@@ -39,3 +39,11 @@ When you create a PR our CircleCI job will automatically build our docs for you 
 
 ## Testing
 Both PatternFly 3 and PatternFly 4 use [Jest](https://facebook.github.io/jest/) for running tests. We use Airbnb's [Enzyme](http://airbnb.io/enzyme/) to render components using our own [snapshot-serializer](https://github.com/patternfly/patternfly-react/blob/master/packages/patternfly-4/react-core/scripts/snapshot-serializer.js). 
+
+```
+yarn test:pf3
+```
+or
+```
+yarn test:pf4
+```
