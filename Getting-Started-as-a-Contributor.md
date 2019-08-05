@@ -7,6 +7,7 @@ We highly recommend [React's Documentation](https://reactjs.org/docs/hello-world
 Our team has also put together some resources for learning React!
 * [Notes for React Beginners](https://docs.google.com/document/d/1O773jB-t8NgirkIA5pnPWjmZRRy9iZ02HS35I7EEYOw/edit) by Mike Turley (@mturley)
 * [Getting Started w/ React](https://gist.github.com/priley86/770aaf64ccca5bdfdb4beee208956f7b) by Patrick Riley (@priley86)
+* [React.Children cloning and mapping](https://mxstbr.blog/2017/02/react-children-deepdive/)
 
 ## Docs
 ### PatternFly 3
