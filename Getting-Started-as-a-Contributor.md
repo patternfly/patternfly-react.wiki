@@ -10,6 +10,13 @@ Our team has also put together some resources for learning React!
 * [React.Children cloning and mapping](https://mxstbr.blog/2017/02/react-children-deepdive/)
 
 ## Docs
+
+First, build our entire project:
+
+```sh
+yarn install && yarn build
+```
+
 ### PatternFly 3
 PatternFly 3 uses React Storybook to demonstrate React UI components and patterns. You can read more about Storybook UI Development in its [README](https://github.com/patternfly/patternfly-react/tree/master/packages/patternfly-3/patternfly-react#storybook-ui-development).
 
@@ -17,6 +24,8 @@ You can run PatternFly 3 docs locally using:
 ```
 yarn start:pf3
 ```
+
+Then http://localhost:6006 should automatically open.
 
 When you create a PR our CircleCI job will automatically make a storybook for you and upload a preview link.
 
@@ -35,6 +44,8 @@ You can run PatternFly 4 docs locally using:
 ```
 yarn start:pf4
 ```
+
+Then navigate to http://localhost:8000
 
 When you create a PR our CircleCI job will automatically build our docs for you and upload a preview link. 
 
