@@ -15,7 +15,7 @@ yarn add null-loader --dev
 ```js
 {
   test: /\.css$/,
-  include: stylesheet => stylesheet.indexOf('@patternfly/react-styles/css/') > -1,
+  include: stylesheet => stylesheet.includes('@patternfly/react-styles/css/'),
   use: ["null-loader"]
 }
 ```
