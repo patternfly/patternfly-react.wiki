@@ -1,4 +1,3 @@
-# Releasing
 Whenever someone runs `npm install @patternfly/react-core` they aren't using our latest code from master. Instead, they're using a "promoted" version that we've tested in product.
 
 ## Prereleasing
