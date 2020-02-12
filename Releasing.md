@@ -1,10 +1,10 @@
 # Releasing
 Whenever someone runs `npm install @patternfly/react-core` they aren't using our latest code from master. Instead, they're using a "promoted" version that we've tested in product.
 
-## How we prerelease
+## Prereleasing
 Every commit to master runs `lerna publish`, which causes packages whose files have changed to be released to [NPM](https://www.npmjs.com/package/@patternfly/react-core) under a `prerelease` tag. Some packages do not use prereleases, like [react-icons](https://www.npmjs.com/package/@patternfly/react-icons), and some packages are not released at all like react-docs. Some like [react-styled-system](https://www.npmjs.com/package/@patternfly/react-styled-system) haven't been released in 7+ months, are unused, and can be ignored in all steps.
 
-## How we release
+## Testing in product
 Since most of our `@patternfly/react-*` packages release on a prerelease cycle and might break products, we periodically promote them from "prerelease" to "latest" after testing in-product. The version numbers can be gathered by checking [the commit messages of the latest few commits by patternfly-build in master's commit log](https://github.com/patternfly/patternfly-react/commits/master). Grab the latest version numbers for the following 10 packages:
 - @patternfly/react-catalog-view-extension
 - @patternfly/react-charts
