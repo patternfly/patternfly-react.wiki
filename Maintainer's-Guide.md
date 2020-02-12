@@ -59,4 +59,3 @@ Our CircleCI config is [here](https://github.com/patternfly/patternfly-react/blo
 Some things to note about the config:
 - We cache `node_modules` for each sub-project based off the root `yarn.lock`
 - We cache `dist` folders and selectively build the projects that have changed based off the contents of their `src` directories
-- We only build our integration tests because running them takes >10m
