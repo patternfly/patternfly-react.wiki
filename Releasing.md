@@ -29,4 +29,6 @@ npm dist-tag add @patternfly/react-catalog-view-extension@1.3.14 latest
 ...
 ```
 
-Simply run the `npm dist-tag add @patternfly/react-*@version latest` commands after verifying the `@version` part is the same version as was tested in product. Once the 9 packages are promoted (react-icons being the exception), we have a release! :tada: 
+Simply run the `npm dist-tag add @patternfly/react-*@version latest` commands after verifying the `@version` part is the same version as was tested in product. Once all 11 packages are promoted, we have a release! :tada: 
+
+Next steps: update patternfly.org to reflect the new release & release notes.
