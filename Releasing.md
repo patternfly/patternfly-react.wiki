@@ -1,10 +1,10 @@
 Whenever someone runs `npm install @patternfly/react-core` they aren't using our latest code from master. Instead, they're using a "promoted" version that we've tested in product.
 
 ## Prereleasing
-Every commit to master runs `lerna publish`, which causes packages whose files have changed to be released to [NPM](https://www.npmjs.com/package/@patternfly/react-core) under a `prerelease` tag. Some packages do not use prereleases, like [react-icons](https://www.npmjs.com/package/@patternfly/react-icons), and some packages are not released at all like react-docs. Some like [react-styled-system](https://www.npmjs.com/package/@patternfly/react-styled-system) haven't been released in 7+ months, are unused, and can be ignored in all steps.
+Every commit to master runs `lerna publish`, which causes packages whose files have changed to be released to [NPM](https://www.npmjs.com/package/@patternfly/react-core) under a `prerelease` tag. Some packages do not use prereleases, like [react-icons](https://www.npmjs.com/package/@patternfly/react-icons), and some packages are not released at all like react-integration. Some like [react-styled-system](https://www.npmjs.com/package/@patternfly/react-styled-system) haven't been released in 7+ months, are unused, and can be ignored in all steps.
 
 ## Testing in product
-Since most of our `@patternfly/react-*` packages release on a prerelease cycle and might break products, we periodically promote them from "prerelease" to "latest" after testing in-product. The version numbers can be gathered by checking [a page @redallen built](https://www.patternfly.org/versions.html). Grab the latest version numbers for the following 11 packages:
+Since most of our `@patternfly/react-*` packages release on a prerelease cycle and might break products, we periodically promote them from "prerelease" to "latest" after testing in-product. The version numbers can be gathered by checking NPM or repo tags. Grab the latest version numbers for the following 11 packages:
 - @patternfly/patternfly
 - @patternfly/react-catalog-view-extension
 - @patternfly/react-charts
