@@ -20,7 +20,7 @@ Since most of our `@patternfly/react-*` packages release on a prerelease cycle a
 and share them with product testers. You might have to do this a few more times if product testers require changes to our packages to not break their products.
 
 ## Promoting
-Once product testers have approved, @redallen has written [a script](https://github.com/patternfly/patternfly-react/blob/master/scripts/promote.js) to echo the commands to promote, which should always be done manually after verification from products.
+Once product testers have approved, @redallen has written [a script](https://github.com/patternfly/patternfly-react/blob/master/scripts/promote.sh) to echo the commands to promote, which should always be done manually after verification from products.
 
 The output looks like:
 ```sh
