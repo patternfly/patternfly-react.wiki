@@ -15,23 +15,13 @@ Cons:
 - ???
 
 ## Dependencies
-PatternFly uses [yarn workspaces](https://yarnpkg.com/lang/en/docs/workspaces/) to manage our monorepo dependencies and inter-dependencies. Everything can be [hoisted](https://yarnpkg.com/blog/2018/02/15/nohoist/) fine on Windows, OSX, and Linux. Node module resolution works great, except for with `node-sass` in PF3, which we created [an importer](https://github.com/patternfly/patternfly-react/blob/master/packages/patternfly-3/node-sass-patternfly-importer.js) for.
-
-## Scripts
-We use [lerna](https://lerna.js.org/) to manage scripts and package publishing. Its docs are most helpful, as it is rather complicated coming from a single-package mindset.
+PatternFly uses [yarn workspaces](https://yarnpkg.com/lang/en/docs/workspaces/) to manage our monorepo dependencies and inter-dependencies. Everything can be [hoisted](https://yarnpkg.com/blog/2018/02/15/nohoist/) fine on Windows, OSX, and Linux. Node module resolution works great, except for `sass` in catalog-view-extension, which we created [an importer](https://github.com/patternfly/patternfly-react/blob/main/packages/react-catalog-view-extension/buildSass.js#L10) for.
 
 ## Building
-We are a component library, so we differ from a traditional SPA in distributing our JS and CSS. Rather than using [Webpack](https://webpack.js.org/) for our components to create a bundle of ES5 JS, we use [Babel](https://babeljs.io/docs/en/) to convert our source JS/TS files to various module types, including `esm`, `commonjs`, and `umd`. To create our types for PatternFly 4, we use `tsc` but discard its JS output.
+We are a component library which differs from a traditional SPA in distributing our JS and CSS. Rather than using [Webpack](https://webpack.js.org/) for our components to create a bundle of JS, we use [Typescript](https://www.typescriptlang.org/) to convert our source TS files to various module types, including `esm`, `commonjs`, and `umd`. We also publish our types `.d.ts`.
 
 We use Babel plugins to support language features. PF3 uses Babel 6, and PF4 uses Babel 7.
 
-| Feature          | Example                                                           | PF3 Extension                            | PF4 Extension                              |
-|------------------|-------------------------------------------------------------------|------------------------------------------|--------------------------------------------|
-| Class Properties | `class Foo { classMember = 1 }`                 | transform-export-extensions | @babel/proposal-class-properties           |
-| Default Export   | `export * as ns from 'mod';` | transform-export-extensions              | @babel/plugin-proposal-export-default-from |
-| Rest Spread      | `const newObj = {...oldObj};`                     | transform-object-rest-spread             | @babel/proposal-object-rest-spread         |
-
-PF4 uses Typescript, so it uses [typescript-to-proptypes](https://www.npmjs.com/package/babel-plugin-typescript-to-proptypes) to create PropTypes for JS consumers from our TS.
 
 ### Incremental build
 Running `yarn build` to build all our packages takes a while on a 2015 Macbook:
@@ -41,20 +31,18 @@ user    4m12.904s
 sys     0m29.120s
 ```
 
-Many of our packages are not updated in-between local or CI builds. Our [incremental build script](https://github.com/patternfly/patternfly-react/blob/master/scripts/incrementalBuild.js) hashes the contents of `src` for many of our packages to track changes and only rebuild necessary packages.
+Many of our packages are not updated in-between local or CI builds. We leverage `tsc`s [incremental build option](https://www.typescriptlang.org/tsconfig/#incremental) to track file changes between builds and only rebuild necessary packages.
 
 ## Continuous Deployment
-We use CircleCI to continually test and generate preview links for PRs and create rolling-prereleases for pushes to `master`.
+We use GitHub Actions to continually test and generate preview links for PRs and create rolling prereleases for pushes to `main`.
 
-Our CircleCI flow for PRs looks like this:
+Our pipeline looks like this:
 
-![CircleCI PR flow](https://i.imgur.com/AhX824I.png)
+![Pipeline](https://i.imgur.com/UDclZru.png)
 
-Master gets an additional `deploy_prerelease` step, and updates the docs at https://patternfly-react.surge.sh:
+Only pushes to `main` trigger the `deploy` step which uses [lerna](https://lerna.js.org/) to publish packages. Lerna bumps the versions all changed packages and their dependents, pushes git tags, pushes a git commit, and then publishes to npm using GH_TOKEN and NPM_TOKEN.
 
-![CircleCI master flow](https://i.imgur.com/yPl1hOC.png)
-
-Our CircleCI config is [here](https://github.com/patternfly/patternfly-react/blob/master/.circleci/config.yml), along with our [shell scripts](https://github.com/patternfly/patternfly-react/tree/master/.circleci) for many of the steps.
+Our GitHub actions config is [here](https://github.com/patternfly/patternfly-react/blob/master/.github/workflows-src), along with our scripts for some of the steps. It's difficult to conditionally check whether the workflow is running in a PR or on the `main` branch so we need two workflow files. Most steps are duplicated between the 2, so in order to keep the pipeline [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) there's a simple [templating script](https://github.com/patternfly/patternfly-react/blob/main/.github/generate-workflows.js) to generate the real workflow files.
 
 Some things to note about the config:
 - We cache `node_modules` for each sub-project based off the root `yarn.lock`
