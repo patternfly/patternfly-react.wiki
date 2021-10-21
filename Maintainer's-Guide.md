@@ -20,7 +20,10 @@ PatternFly uses [yarn workspaces](https://yarnpkg.com/lang/en/docs/workspaces/) 
 Our packages themselves have few dependencies for better maintainability. Since PatternFly is [widely used](https://www.npmjs.com/package/@patternfly/react-core) it's best to keep the dependencies to a minimum so the [bundle size](https://bundlephobia.com/package/@patternfly/react-core) stays small.
 
 ## Building
-We are a component library which differs from a traditional SPA in distributing our JS and CSS. Rather than using [Webpack](https://webpack.js.org/) for our components to create a bundle of JS, we use [Typescript](https://www.typescriptlang.org/) to convert our source TS files to various module types, including `esm`, `commonjs`, and `umd`. We also publish our types `.d.ts`.
+We are a component library which differs from a traditional SPA in distributing our JS and CSS. Rather than using [Webpack](https://webpack.js.org/) for our components to create a bundle of JS, we use [Typescript](https://www.typescriptlang.org/) to convert our source TS files to various module types, including `esm`, `commonjs`, and `umd`. We also publish our `.d.ts` types for our Typescript consumers which is currently about half of all consumers.
+
+### CSS
+Our `react-styles` package consumes CSS from our [@patternfly/patternfly](https://github.com/patternfly/patternfly) and extracts the class names to Javascript variables for use in React. `react-styles` also writes `require('component-name.css');` so that bundlers include CSS only for the components that they use. 
 
 ### Incremental build
 Many of our packages are not updated in-between local or CI builds. We leverage `tsc`s [incremental build option](https://www.typescriptlang.org/tsconfig/#incremental) to track file changes between builds and only rebuild necessary packages.
