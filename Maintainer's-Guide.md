@@ -17,6 +17,8 @@ Cons:
 ## Dependencies
 PatternFly uses [yarn workspaces](https://yarnpkg.com/lang/en/docs/workspaces/) to manage our monorepo dependencies and inter-dependencies. [Node module resolution](https://nodejs.org/api/modules.html#requireresolverequest-options) works great, except for `sass` in catalog-view-extension, which we created [an importer](https://github.com/patternfly/patternfly-react/blob/main/packages/react-catalog-view-extension/buildSass.js#L10) for.
 
+Our packages themselves have few dependencies for better maintainability. Since PatternFly is [widely used](https://www.npmjs.com/package/@patternfly/react-core) it's best to keep the dependencies to a minimum so the [bundle size](https://bundlephobia.com/package/@patternfly/react-core) stays small.
+
 ## Building
 We are a component library which differs from a traditional SPA in distributing our JS and CSS. Rather than using [Webpack](https://webpack.js.org/) for our components to create a bundle of JS, we use [Typescript](https://www.typescriptlang.org/) to convert our source TS files to various module types, including `esm`, `commonjs`, and `umd`. We also publish our types `.d.ts`.
 
