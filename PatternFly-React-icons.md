@@ -1,6 +1,6 @@
 # PatternFly React [icons](http://patternfly-react.surge.sh/icons)
 
-- Continuation of process started in [PatternFly Core repo](https://github.com/patternfly/patternfly/wiki/PF-Core-icons).
+_Continuation of process started in [PatternFly Core repo](https://github.com/patternfly/patternfly/wiki/PF-Core-icons); consumed & documented on the website through the [PatternFly Org repo](https://github.com/patternfly/patternfly-org/wiki/PatternFly-Org-icons)._
 
 ## Workflow overview
 - Core icons run through the [react-icons](https://github.com/patternfly/patternfly-react/blob/main/packages/react-icons/README.md) package where they are converted from [JSON objects](https://github.com/patternfly/patternfly/blob/main/src/icons/definitions/pf-icons.json) (with width, height, & svgPathData properties) into react components.
