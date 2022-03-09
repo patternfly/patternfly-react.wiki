@@ -46,7 +46,9 @@ Because RTL doesn’t support shallow rendering some components may need to be m
 
 ## Callback mocking example
 For the component:
+```js
 const MyButton = ({ onClick }) => <button onClick={onClick}>Text</button>;
+```
 
 Adequate testing for this component’s functionality would ensure that the provided `onClick` callback prop is called when expected, and also that it’s not called when not expected. It may look like:
 
