@@ -110,7 +110,8 @@ describe('rendering', () => {
 ```
 
 Notice that here `jest.mock` takes two arguments, the path to the component you’re mocking from the test file, and a function that returns another function that returns the JSX being used in your mock.
-Testing components that rely on contexts
+
+# Testing components that rely on contexts
 When the component you’re testing relies on a context, you can either import the actual context that will be used or mock the context similarly to how a child component is mocked.
 
 Whichever way you choose you will need to provide a `value` prop to the `Context.Provider` with the needed values, with your component under test as a child. This is done in the same way you would provide the values to the context in real-world usage.
