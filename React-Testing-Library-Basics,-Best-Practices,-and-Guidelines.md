@@ -1,5 +1,5 @@
 # Philosophy
-Read the RTL (React  Testing Library) docs intro page for the quick “why” behind RTL. “The RTL way” of testing is primarily behavior-driven, with a focus on not testing implementation details of a component.
+Read the [RTL (React  Testing Library) docs intro page](https://testing-library.com/docs/) for the quick “why” behind RTL. “The RTL way” of testing is primarily behavior-driven, with a focus on not testing implementation details of a component.
 
 # Basics
 ## Rendering components
