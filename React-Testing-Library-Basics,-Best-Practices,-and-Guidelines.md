@@ -12,7 +12,7 @@ Rather than assigning the value of `render` to a variable like we would with `sh
 
 Using `screen` simplifies test writing because it allows you to use `render` in one way rather than having to destructure it differently depending on what you want to test.
 
-The exception to using `screen` is that snapshot testing does require assigning `render`s return value to a variable, then accessing that object's `container` property. 
+The exception to using `screen` is that snapshot testing does require destructuring `render`s return value to access its `asFragment` property.
 
 ## Testing user events
 ### Simulating user input
@@ -101,9 +101,9 @@ jest.mock('../RandomHeader', () => () => <h1>Header text</h1>);
 
 describe('rendering', () => {
   it('matches the snapshot', () => {
-    const view = render(<MyPage />);
+    const { asFragment } render(<MyPage />);
 
-    expect(view.container).toMatchSnapshot();
+    expect(asFragment()).toMatchSnapshot();
   });
 });
 
@@ -116,7 +116,21 @@ When the component you’re testing relies on a context, you can either import t
 
 Whichever way you choose you will need to provide a `value` prop to the `Context.Provider` with the needed values, with your component under test as a child. This is done in the same way you would provide the values to the context in real-world usage.
 
+# Testing style standards / guidance
+
+## Snapshots vs explicit testing for class name verification
+Snapshots should be used sparingly going forward with a focus on explicitly checking for the class names that we expect to exist (for instance by using [jest-dom's toHaveClass matcher](https://github.com/testing-library/jest-dom#tohaveclass)).
+
+As a general rule, most components will likely only need a single snapshot test.
+
+## Test abstraction vs repeating setup
+Whether to abstract elements of test setup from each test block or leave all of a tests setup in the associated test block is a highly variable decision with no hard rules.
+
+Our current guidance is to default to *not* abstracting setup unless that setup "excessively" bloats the test suite, or the abstraction helps clarify the purpose of the test by making it easier to distinguish what elements of the setup are changing for each test.
+
+## Mocking child components vs including them in tests
+Current guidance is to default to mocking child components for unit testing of the props a component is passing.
+
 # Further reading
 * Read this [page about migrating from Enzyme to RTL](https://testing-library.com/docs/react-testing-library/migrate-from-enzyme) for a longer (but very good) rundown by the RTL team themselves.
 * This [article about some common RTL mistakes](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library) by one of the RTL developers is also very good.
-
