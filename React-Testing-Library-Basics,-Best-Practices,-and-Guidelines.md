@@ -131,6 +131,15 @@ Our current guidance is to default to *not* abstracting setup unless that setup 
 ## Mocking child components vs including them in tests
 Current guidance is to default to mocking child components for unit testing of the props a component is passing.
 
+## Monolithic vs split test files
+Rather than having a single monolithic test file for each component as they appear in our component list, a separate test file should be used for each individual component that we export.
+
+## Test nesting and `describe()` block usage
+Test cases do not need to all be wrapped in `describe()` blocks which only state the component they're for. `describe()` blocks should be used to group test cases together within a test suite when needed, i.e. when using a shared setup.
+
+## `it()` vs `test()`
+Use `test()` for your test cases rather than `it()` when not inside of a `describe()` block.
+
 # Further reading
 * Read this [page about migrating from Enzyme to RTL](https://testing-library.com/docs/react-testing-library/migrate-from-enzyme) for a longer (but very good) rundown by the RTL team themselves.
 * This [article about some common RTL mistakes](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library) by one of the RTL developers is also very good.
