@@ -118,10 +118,10 @@ Whichever way you choose you will need to provide a `value` prop to the `Context
 
 # Testing style standards / guidance
 
-## Snapshots vs explicit testing for class name verification
-Snapshots should be used sparingly going forward with a focus on explicitly checking for the class names that we expect to exist (for instance by using [jest-dom's toHaveClass matcher](https://github.com/testing-library/jest-dom#tohaveclass)).
+## Snapshot usage
+Snapshots *should not* be used to assert that a specific class is applied to a component. Tests should explicitly check for the class names that we expect to exist (for instance by using [jest-dom's toHaveClass matcher](https://github.com/testing-library/jest-dom#tohaveclass)).
 
-As a general rule, most components will likely only need a single snapshot test.
+Snapshots *should* be used in situations where a component's structure is the primary concern of the test, i.e. for testing that elements are in the correct order.
 
 ## Test abstraction vs repeating setup
 Whether to abstract elements of test setup from each test block or leave all of a tests setup in the associated test block is a highly variable decision with no hard rules.
