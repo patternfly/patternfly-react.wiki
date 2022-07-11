@@ -111,6 +111,14 @@ describe('rendering', () => {
 
 Notice that here `jest.mock` takes two arguments, the path to the component you’re mocking from the test file, and a function that returns another function that returns the JSX being used in your mock.
 
+Additionally, if you need a mocked child component to take children or other props which you can test against you can use the following alternative mock setup to do so:
+
+```js
+jest.mock('../Header', () => ({
+  Header: ({ children, ...props }) => <h1 {...props}>{children}</h1>
+});
+```
+
 # Testing components that rely on contexts
 When the component you’re testing relies on a context, you can either import the actual context that will be used or mock the context similarly to how a child component is mocked.
 
