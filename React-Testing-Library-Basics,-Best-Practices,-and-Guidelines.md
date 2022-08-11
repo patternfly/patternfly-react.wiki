@@ -26,6 +26,7 @@ You may occasionally get a warning in your terminal stating "an update was not w
 1. If neither of the above resolves the warning, the operation causing the issue should be mocked.
 1. If the operation causing the issue can’t be mocked out you can wrap the action in `act()`.
 
+**Note:** The use of Jest's fake timer functionality is an exception to the above guideline, if time passing causes state updates you should wrap your `advanceTimersByTime` calls in `act()`.
 # Queries
 ## Query types:
 * `getBy` / `getAllBy` should be the queries you reach for by default.
