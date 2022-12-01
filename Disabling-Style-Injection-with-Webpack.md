@@ -5,6 +5,11 @@ This is a quick guide to opting-out of the automatic stylesheet injection that h
 
 ## The Solution: **Disable Patternfly React Auto Style Injection**
 
+**Note:** [null-loader has been deprecated](https://github.com/webpack-contrib/null-loader#depreacted), with the suggestion to instead set `resolve.alias.package` to false to [inform webpack to ignore a package](https://webpack.js.org/blog/2020-10-10-webpack-5-release/#deprecated-loaders).
+
+***
+
+
 It's actually quite simple. What you need to do is install/configure `null-loader` in your webpack config and then manually import the individual patternfly stylesheets you want. Let's do it step by step.
 
 1. Install null-loader
